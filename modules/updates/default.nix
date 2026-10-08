@@ -8,5 +8,6 @@
     ./permissionless-upgrade.nix
     # This continuously pulls as long as we have Internet the newest code for our infrastructure repository.
     ./automatic-pull.nix
+    ./comin.nix
   ];
 }

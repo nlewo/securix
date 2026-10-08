@@ -16,6 +16,19 @@
       "url": "https://api.github.com/repos/ryantm/agenix/tarball/refs/tags/0.18.0",
       "hash": "sha256-/FjF9A8HVLVftjdmz1MPA2G0wSYWRaC628NTAsCqeyI="
     },
+    "comin": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nlewo",
+        "repo": "comin"
+      },
+      "branch": "lanzaboote-genlist",
+      "submodules": false,
+      "revision": "5638c60c4adec4ee209b7d34a7b5a5162723545e",
+      "url": "https://github.com/nlewo/comin/archive/5638c60c4adec4ee209b7d34a7b5a5162723545e.tar.gz",
+      "hash": "sha256-i/5Q1b6srPnOGDSJnkugqKqQ0f5YUOp9cvuVCghFp00="
+    },
     "disko": {
       "type": "Git",
       "repository": {
@@ -43,20 +56,17 @@
       "hash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk="
     },
     "lanzaboote": {
-      "type": "GitRelease",
+      "type": "Git",
       "repository": {
         "type": "GitHub",
-        "owner": "nix-community",
+        "owner": "nlewo",
         "repo": "lanzaboote"
       },
-      "pre_releases": false,
-      "version_upper_bound": null,
-      "release_prefix": null,
+      "branch": "genlist",
       "submodules": false,
-      "version": "v1.2.0",
-      "revision": "d4db37c6f22c63339562672babec51a8952f1325",
-      "url": "https://api.github.com/repos/nix-community/lanzaboote/tarball/refs/tags/v1.2.0",
-      "hash": "sha256-sr4Kfp6yaXUeyKL6n0Y8/ElcR3momIRC20HFc+LF22s="
+      "revision": "b1957fec000ba80836bc3f90623fac825fe21fac",
+      "url": "https://github.com/nlewo/lanzaboote/archive/b1957fec000ba80836bc3f90623fac825fe21fac.tar.gz",
+      "hash": "sha256-07PRfkZbPsOwLberXb8zThm7xxMEDK9Hvb/04lFHjqs="
     },
     "nixpkgs": {
       "type": "Channel",

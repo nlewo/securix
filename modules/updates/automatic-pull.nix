@@ -45,7 +45,7 @@ in
     };
   };
 
-  config = mkIf cfg.enable {
+  config = mkIf (cfg.enable && cfg.mode == "legacy") {
     systemd.services.system-infrastructure-sync = {
       description = "Synchronization of the system infrastructure repository";
       # The upgrade must always retry, even after many consecutive failures

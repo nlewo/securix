@@ -98,6 +98,7 @@ in
   tests = import ./tests {
     pkgs = pkgs';
     libSecurix = lib-securix;
+    inherit sources;
   };
   inherit
     docs

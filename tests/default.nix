@@ -3,7 +3,12 @@
 #
 # SPDX-License-Identifier: MIT
 
-{ pkgs, libSecurix }: {
+{
+  pkgs,
+  libSecurix,
+  sources,
+}:
+{
   minimal = import ./minimal.nix { inherit pkgs libSecurix; };
   anssi-minimal = import ./anssi-minimal.nix { inherit pkgs libSecurix; };
   idempotent-autoinstall = import ./idempotent-autoinstall.nix { inherit pkgs libSecurix; };
@@ -13,4 +18,5 @@
   browsers = import ./browsers.nix { inherit pkgs libSecurix; };
   hostname-without-identity = import ./hostname-without-identity.nix { inherit pkgs libSecurix; };
   headless-terminal = import ./headless-terminal.nix { inherit pkgs libSecurix; };
+  comin = import ./comin.nix { inherit pkgs libSecurix sources; };
 }
